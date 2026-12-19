@@ -1,31 +1,5 @@
 module.exports = [
 	{
-		id: "minecraft-mods",
-		title: "Minecraft mods",
-		description:
-			"Mods I've made for Minecraft",
-		imagePath: "/assets/images/minecraft-mods",
-		url: "/project/minecraft-mods",
-		bgColor: "bg-blue-200",
-		tech: ["Java", "Fabric", "Minecraft 26.3"],
-		about: [
-			`Small mods for Minecraft, made with the Fabric mod loader. Just like with my Quake maps,
-			I like making content for the games I play.`,
-		],
-		moreDetails: [
-			{
-				sectionHeader: "Decorative Axolotl Blocks",
-				sectionHeaderImageName: "decorative-axolotl-blocks",
-				sectionDetails: `Put stuffed axolotls inside glass blocks! Use a bucket of axolotl on a glass or stained glass block
-					and the axolotl ends up inside it. Every axolotl colour works, both adults and babies, in clear glass and all
-					16 stained glass colours. The blocks look just like ordinary glass and join seamlessly with the glass around them,
-					so you can build axolotls into walls and windows.<br><br>
-					Source code and build instructions are in the
-					<a class='text-custom-blue' href="https://github.com/martinheterjag/decorative-axolotl-blocks">GitHub repository</a>.`,
-			},
-		],
-	},
-	{
 		id: "synth-mhj-01",
 		title: "Synth MHJ-01",
 		description:
@@ -263,6 +237,32 @@ module.exports = [
 					The effect is very versatile and it's easy to tweak, for anyone who wants to quickly add a
 					reverb, find a good sound and make awesome music.`,
 			}
+		],
+	},
+	{
+		id: "minecraft-mods",
+		title: "Minecraft mods",
+		description:
+			"Mods I've made for Minecraft",
+		imagePath: "/assets/images/minecraft-mods",
+		url: "/project/minecraft-mods",
+		bgColor: "bg-blue-200",
+		tech: ["Java", "Fabric", "Minecraft 26.3"],
+		about: [
+			`Small mods for Minecraft, made with the Fabric mod loader. Just like with my Quake maps,
+			I like making content for the games I play.`,
+		],
+		moreDetails: [
+			{
+				sectionHeader: "Decorative Axolotl Blocks",
+				sectionHeaderImageName: "decorative-axolotl-blocks",
+				sectionDetails: `Put stuffed axolotls inside glass blocks! Use a bucket of axolotl on a glass or stained glass block
+					and the axolotl ends up inside it. Every axolotl colour works, both adults and babies, in clear glass and all
+					16 stained glass colours. The blocks look just like ordinary glass and join seamlessly with the glass around them,
+					so you can build axolotls into walls and windows.<br><br>
+					Source code and build instructions are in the
+					<a class='text-custom-blue' href="https://github.com/martinheterjag/decorative-axolotl-blocks">GitHub repository</a>.`,
+			},
 		],
 	},
 	{
