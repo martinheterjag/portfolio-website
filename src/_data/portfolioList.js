@@ -259,9 +259,25 @@ module.exports = [
 				sectionDetails: `Put stuffed axolotls inside glass blocks! Use a bucket of axolotl on a glass or stained glass block
 					and the axolotl ends up inside it. Every axolotl colour works, both adults and babies, in clear glass and all
 					16 stained glass colours. The blocks look just like ordinary glass and join seamlessly with the glass around them,
-					so you can build axolotls into walls and windows.<br><br>
+					so you can build axolotls into walls and windows. The mod also has axolotl statues and axolotl boats and
+					minecarts, shown below.<br><br>
 					Source code and build instructions are in the
 					<a class='text-custom-blue' href="https://github.com/martinheterjag/decorative-axolotl-blocks">GitHub repository</a>.`,
+			},
+			{
+				sectionHeader: "Axolotl statues",
+				sectionHeaderImageName: "axolotl-statues",
+				sectionDetails: `Big axolotl statues in copper, gold or iron, resting on a quartz pedestal. Craft one from eight
+					blocks of the metal around a bucket of axolotl. The eyes are made of a different material so they stand out:
+					diamond on gold, gold on iron and iron on copper. The statue is solid where the axolotl is, like stairs or a bed,
+					so you can climb up on its back.`,
+			},
+			{
+				sectionHeader: "Axolotl boats and minecarts",
+				sectionHeaderImageName: "axolotl-boats",
+				sectionDetails: `Use a bucket of axolotl on a boat or a minecart and it turns into an axolotl, in that axolotl's
+					colour, with a head, gills, legs and a tail. Boats keep their wooden paddles. They ride and float just like the
+					ordinary boat and minecart.`,
 			},
 		],
 	},
