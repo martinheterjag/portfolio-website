@@ -267,35 +267,22 @@ module.exports = [
 			{
 				sectionHeader: "An axolotl house",
 				sectionHeaderImageName: "axolotl-house",
-				sectionDetails: `Everything in the mod, put to use. The walls are axolotl head blocks, with gold ones at the
-					corners, and the roof is axolotl stairs and slabs. The windows are glass with stuffed axolotls in it,
-					and an axolotl chest stands on each side of the door. In the garden there are statues, beds, cushions
-					round a campfire, a boat in the pond and a minecart on its rails. The player wears the full axolotl
-					outfit: a hood, a sweater, pants with a tail, and slippers.`,
+				sectionDetails: `Everything in the mod in one build, with the player in the full axolotl outfit.`,
 			},
 			{
 				sectionHeader: "Axolotl chests",
 				sectionHeaderImageName: "axolotl-chests",
-				sectionDetails: `Sneak and empty a bucket of axolotl on a chest and it becomes an axolotl chest in that
-					axolotl's colour. Its mouth is the lid: the upper jaw, with the eyes and gills, opens when you look
-					inside, and the inside is lined like an ordinary chest's, in the axolotl's colour. An axolotl chest holds
-					as much as a double chest in a single block. Use it on a double chest and only the half you clicked
-					changes, so nothing in the chest is lost.`,
+				sectionDetails: `Axolotl chests open their mouths and hold as much as a double chest.`,
 			},
 			{
 				sectionHeader: "Axolotl statues",
 				sectionHeaderImageName: "axolotl-statues",
-				sectionDetails: `Big axolotl statues in copper, gold or iron, resting on a quartz pedestal. Craft one from eight
-					blocks of the metal around a bucket of axolotl. The eyes are made of a different material so they stand out:
-					diamond on gold, gold on iron and iron on copper. The statue is solid where the axolotl is, like stairs or a bed,
-					so you can climb up on its back.`,
+				sectionDetails: `Axolotl statues in gold, iron and copper, with eyes of diamond, gold and iron.`,
 			},
 			{
 				sectionHeader: "Axolotl boats and minecarts",
 				sectionHeaderImageName: "axolotl-boats",
-				sectionDetails: `Use a bucket of axolotl on a boat or a minecart and it turns into an axolotl, in that axolotl's
-					colour, with a head, gills, legs and a tail. Boats keep their wooden paddles. They ride and float just like the
-					ordinary boat and minecart.`,
+				sectionDetails: `Axolotl boats and minecarts in every axolotl colour.`,
 			},
 		],
 	},
