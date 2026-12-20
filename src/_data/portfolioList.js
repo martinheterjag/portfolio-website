@@ -259,10 +259,28 @@ module.exports = [
 				sectionDetails: `Put stuffed axolotls inside glass blocks! Use a bucket of axolotl on a glass or stained glass block
 					and the axolotl ends up inside it. Every axolotl colour works, both adults and babies, in clear glass and all
 					16 stained glass colours. The blocks look just like ordinary glass and join seamlessly with the glass around them,
-					so you can build axolotls into walls and windows. The mod also has axolotl statues and axolotl boats and
-					minecarts, shown below.<br><br>
+					so you can build axolotls into walls and windows. The mod also has axolotl statues, boats and minecarts,
+					clothing, building blocks, beds, cushions and chests, shown below.<br><br>
 					Source code and build instructions are in the
 					<a class='text-custom-blue' href="https://github.com/martinheterjag/decorative-axolotl-blocks">GitHub repository</a>.`,
+			},
+			{
+				sectionHeader: "An axolotl house",
+				sectionHeaderImageName: "axolotl-house",
+				sectionDetails: `Everything in the mod, put to use. The walls are axolotl head blocks, with gold ones at the
+					corners, and the roof is axolotl stairs and slabs. The windows are glass with stuffed axolotls in it,
+					and an axolotl chest stands on each side of the door. In the garden there are statues, beds, cushions
+					round a campfire, a boat in the pond and a minecart on its rails. The player wears the full axolotl
+					outfit: a hood, a sweater, pants with a tail, and slippers.`,
+			},
+			{
+				sectionHeader: "Axolotl chests",
+				sectionHeaderImageName: "axolotl-chests",
+				sectionDetails: `Sneak and empty a bucket of axolotl on a chest and it becomes an axolotl chest in that
+					axolotl's colour. Its mouth is the lid: the upper jaw, with the eyes and gills, opens when you look
+					inside, and the inside is lined like an ordinary chest's, in the axolotl's colour. An axolotl chest holds
+					as much as a double chest in a single block. Use it on a double chest and only the half you clicked
+					changes, so nothing in the chest is lost.`,
 			},
 			{
 				sectionHeader: "Axolotl statues",
